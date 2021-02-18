@@ -1,4 +1,4 @@
-[atras](((https://github.com/gamelockeryt/Vengadores/wiki/home)))#Misiones
+#Misiones
 
 Aqui veremos las misiones
 
